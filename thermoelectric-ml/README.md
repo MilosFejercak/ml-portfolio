@@ -1,0 +1,39 @@
+# Thermoelectric ML
+
+Learning machine learning for materials science by predicting thermoelectric performance.
+
+**Goal:** predict the thermoelectric figure of merit **zT** from a material's chemical
+composition and the measurement temperature. Later: predict the Seebeck coefficient, then
+move to a larger computed dataset (BoltzTraP).
+
+## Roadmap
+
+1. Project setup
+2. **Explore the data** – `notebooks/01_explore_data.ipynb`
+3. Turn compositions into numbers (Magpie features) plus temperature
+4. Random forest baseline, scored with MAE and R²
+5. Split train/test by composition so the model can't "peek" at a material it was trained on
+6. Add Seebeck, then the BoltzTraP dataset
+
+## Data
+
+`ucsb_thermoelectrics` from [matminer](https://hackingmaterials.lbl.gov/matminer/):
+~1,100 experimental measurements collected from 108 papers
+(Gaultois et al., *Chem. Mater.* 2013, doi:10.1021/cm400893e).
+The notebook downloads it automatically the first time it runs.
+
+## Layout
+
+```
+notebooks/   step-by-step Jupyter notebooks (saved with their outputs, readable on GitHub)
+figures/     plots exported by the notebooks
+data/        local data cache (not committed)
+src/         reusable code, once there is some
+```
+
+## Running it yourself (optional)
+
+```
+pip install -r requirements.txt
+jupyter lab
+```
