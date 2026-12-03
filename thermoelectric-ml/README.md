@@ -14,8 +14,11 @@ move to a larger computed dataset (BoltzTraP).
 4. **First model** – `notebooks/03_random_forest.ipynb`: random forest scored with MAE and R²,
    comparing a random split with splits by composition and by chemical family.
    Honest result (new chemical family): MAE ≈ 0.13, R² ≈ 0.60; a random split overstates it (R² ≈ 0.81)
-5. Improve the model (e.g. gradient boosting, predicting log zT to help with the best materials)
-6. Add Seebeck, then the BoltzTraP dataset
+5. **Seebeck coefficient** – `notebooks/04_seebeck.ipynb`: same model and splits, target S (µV/K).
+   The p-type/n-type sign is predicted well (88 % right for a new chemical family), the size of S
+   poorly. Honest result: MAE ≈ 94 µV/K, R² ≈ 0.42 (random split: R² ≈ 0.89)
+6. Improve the model (e.g. gradient boosting, predicting log zT to help with the best materials)
+7. Move to the larger computed BoltzTraP dataset
 
 ## Data
 
