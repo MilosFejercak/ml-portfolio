@@ -6,4 +6,4 @@ Machine learning projects, mostly for materials science.
 
 | Project | What it does | Status |
 |---|---|---|
-| [Thermoelectric ML](thermoelectric-ml/) | Predicts the thermoelectric figure of merit zT of materials from their chemical composition and temperature | BoltzTraP (computed data) done (step 6 of 7) |
+| [Thermoelectric ML](thermoelectric-ml/) | Predicts the thermoelectric figure of merit zT of materials from their chemical composition and temperature | Crystal-structure features done (step 7 of 8) |

@@ -23,7 +23,12 @@ whether a much larger computed dataset (BoltzTraP) gives better results.
    the same as a random split (0.71). Most of that is telling metals from semiconductors; among
    semiconductors R² is only ≈ 0.29. A learning curve shows each 10× more data adds about 0.1 R².
    Computed and measured S agree poorly for the 28 formulas in both datasets.
-7. Improve the model (e.g. structure features, gradient boosting, predicting log zT)
+7. **Crystal-structure features** – `notebooks/06_structure_features.ipynb`: adds 132 features computed
+   from each material's crystal structure (density, symmetry, neighbour geometry, layered or not) to the
+   Magpie features, on the same splits as step 6. A small but real gain: new chemical family R² 0.67 → 0.70,
+   semiconductors only 0.29 → 0.33. The model still barely tells polymorphs apart. Adding the computed band
+   gap jumps semiconductors to R² 0.77, but that is a near-cheat (it comes from the same DFT calculation as S)
+8. Improve the model further (e.g. predict the band gap first, graph neural networks, gradient boosting)
 
 ## Data
 
