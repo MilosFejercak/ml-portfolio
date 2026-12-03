@@ -10,9 +10,11 @@ move to a larger computed dataset (BoltzTraP).
 
 1. Project setup
 2. Explore the data – `notebooks/01_explore_data.ipynb`
-3. **Turn compositions into numbers** – `notebooks/02_features.ipynb`: 132 Magpie features plus temperature
-4. Random forest baseline, scored with MAE and R²
-5. Split train/test by composition so the model can't "peek" at a material it was trained on
+3. Turn compositions into numbers – `notebooks/02_features.ipynb`: 132 Magpie features plus temperature
+4. **First model** – `notebooks/03_random_forest.ipynb`: random forest scored with MAE and R²,
+   comparing a random split with splits by composition and by chemical family.
+   Honest result (new chemical family): MAE ≈ 0.13, R² ≈ 0.60; a random split overstates it (R² ≈ 0.81)
+5. Improve the model (e.g. gradient boosting, predicting log zT to help with the best materials)
 6. Add Seebeck, then the BoltzTraP dataset
 
 ## Data
